@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: segoe UI,sans-serif;
+}
+
+body{
+    background: white;
+    color: #333;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px ;
+}
+.logo{
+    color:#56290d;
+}
+.navbar a{
+    margin: 0 15px;
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+}
+.auth button{
+    background:#b57249 ;
+    border: none;
+    padding:8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+}
+.hero-text h1{
+    font-size: 42px;
+}
+.hero-text span{
+    color:rgb(220, 96, 9)
+}
+.hero-text p{
+    margin: 15px 0;
+    width: 400px;
+}
+.hero-btn button{
+    margin-right:10px; 
+    padding:10px 22px;
+    border-radius: 25px;
+    border:none;
+}
+.primary{
+    background: #ff8a3d;
+    color:white;
+}
+.secondary{
+    background:white ;
+    border:1px solid #ff8a3d;
+    color:#ff8a3d;
+}
+.hero-img img{
+    width: 400px;
+}
+.pets-container{
+    display: flex;
+    gap: 40px;
+}
+.pet-item{
+    text-align: center;
+}
+.pet-item  img{
+    width:90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #e0dcdc;
+}
+.pet-item p{
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.products{
+    padding: 40px 60px;
+}
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+    margin-top: 20px;
+}
+.product{
+    background:#d1c8c8;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+.product img{
+    width:100px;
+}
+.offer{
+    background: #ff8a3d;
+    color: white;
+    margin: 60px;
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+}
+.offer button{
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    color:black;
+}
